@@ -1,0 +1,8 @@
+C:\Users\UCLAB435\Downloads\3382\3382\bin\Debug\3382.exe.config
+C:\Users\UCLAB435\Downloads\3382\3382\bin\Debug\3382.exe
+C:\Users\UCLAB435\Downloads\3382\3382\bin\Debug\3382.pdb
+C:\Users\UCLAB435\Downloads\3382\3382\obj\Debug\3382.csproj.AssemblyReference.cache
+C:\Users\UCLAB435\Downloads\3382\3382\obj\Debug\3382.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB435\Downloads\3382\3382\obj\Debug\3382.exe
+C:\Users\UCLAB435\Downloads\3382\3382\obj\Debug\3382.pdb
+C:\Users\UCLAB435\Downloads\3382\3382\obj\Debug\3382.exe.config
